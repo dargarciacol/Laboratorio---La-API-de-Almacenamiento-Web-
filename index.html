@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova Finance</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+    <main class="contenido">
+
+        <header class="header">
+
+            <div>
+                <h1>Nova Finance</h1>
+                <p>Controla tus finanzas personales.</p>
+            </div>
+
+            <div class="usuario">
+                <i class="fa-solid fa-user"></i>
+                <span>Santiago</span>
+            </div>
+
+        </header>
+
+        <section class="tarjetas">
+
+            <div class="card">
+
+                <div class="icono">
+                    <i class="fa-solid fa-money-bill-wave"></i>
+                </div>
+
+                <div>
+                    <h3>Gasto de Hoy</h3>
+                    <h2 id="totalHoy">$0</h2>
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <div class="icono">
+                    <i class="fa-solid fa-calendar-days"></i>
+                </div>
+
+                <div>
+                    <h3>Gasto del Mes</h3>
+                    <h2 id="totalMes">$0</h2>
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <div class="icono">
+                    <i class="fa-solid fa-chart-pie"></i>
+                </div>
+
+                <div>
+                    <h3>Categorías</h3>
+                    <h2 id="totalCategorias">0</h2>
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <div class="icono">
+                    <i class="fa-solid fa-wallet"></i>
+                </div>
+
+                <div>
+                    <h3>Total Gastos</h3>
+                    <h2 id="totalGastos">0</h2>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="contenedor">
+
+            <div class="formulario">
+
+                <h2>
+                    <i class="fa-solid fa-plus"></i>
+                    Agregar Gasto
+                </h2>
+
+                <input
+                    type="text"
+                    id="descripcion"
+                    placeholder="Descripción del gasto">
+
+                <input
+                    type="number"
+                    id="monto"
+                    placeholder="Monto">
+
+                <select id="categoria">
+                    <option>Comida</option>
+                    <option>Transporte</option>
+                    <option>Entretenimiento</option>
+                    <option>Servicios</option>
+                    <option>Otros</option>
+                </select>
+
+                <button id="agregar">
+                    <i class="fa-solid fa-plus"></i>
+                    Agregar Gasto
+                </button>
+
+            </div>
+
+            <div class="lista">
+
+                <h2>
+                    <i class="fa-solid fa-list"></i>
+                    Historial de Gastos
+                </h2>
+
+                <div id="listaGastos"></div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="main.js"></script>
+
+</body>
+
+</html>
